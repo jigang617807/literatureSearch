@@ -37,8 +37,8 @@ It turns a question into a cited, structured report — with clarification, plan
 ### 1. Clone and configure
 
 ```bash
-git clone git@github.com:qinyu8028/sage-research.git
-cd sage-research
+git clone git@github.com:jigang617807/literatureSearch.git
+cd literatureSearch
 cp .env.example .env
 ```
 

@@ -37,8 +37,8 @@ SAGE 代表 **Search · Analyze · Generate · Evaluate**，也就是“搜索�
 ### 1. 克隆并配置
 
 ```bash
-git clone git@github.com:qinyu8028/sage-research.git
-cd sage-research
+git clone git@github.com:jigang617807/literatureSearch.git
+cd literatureSearch
 cp .env.example .env
 ```
 
