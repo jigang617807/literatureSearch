@@ -1,0 +1,28 @@
+1. 启动后端
+打开 Git Bash：
+cd /d/literatureSearch
+eval "$(conda shell.bash hook)"
+conda activate deep-research
+export SSL_CERT_FILE="D:/Anaconda3/envs/deep-research/Library/ssl/cacert.pem"
+export REQUESTS_CA_BUNDLE="D:/Anaconda3/envs/deep-research/Library/ssl/cacert.pem"
+python server.py
+
+看到类似下面这句，说明后端起来了：
+Uvicorn running on http://0.0.0.0:8000
+后端访问地址是：
+http://localhost:8000
+
+
+或者：
+cd /d/literatureSearch
+bash start-backend.sh
+2. 启动前端
+另开一个 Git Bash：
+cd /d/literatureSearch/web
+npm run dev
+看到 Next.js 启动成功后，打开：
+http://localhost:3000
+3. 一键启动方式
+如果你想用 README 的一键脚本：
+cd /d/literatureSearch
+./setup.sh
